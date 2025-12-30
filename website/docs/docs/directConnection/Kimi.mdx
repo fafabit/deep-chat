@@ -12,7 +12,7 @@ Properties used to connect to [Moonshot AI Kimi](https://platform.moonshot.ai/).
 
 ### `kimi` {#kimi}
 
-- Type: \{<br />
+- Type: `true` | \{<br />
   &nbsp;&nbsp;&nbsp;&nbsp; `model?: string`, <br />
   &nbsp;&nbsp;&nbsp;&nbsp; `temperature?: number`, <br />
   &nbsp;&nbsp;&nbsp;&nbsp; `max_tokens?: number`, <br />
@@ -37,7 +37,7 @@ import Tabs from '@theme/Tabs';
 
 <BrowserOnly>{() => require('@site/src/components/nav/autoNavToggle').readdAutoNavShadowToggle()}</BrowserOnly>
 
-Connect to Moonshot AI's [`chat completion`](https://platform.moonshot.ai/docs/api/chat#chat-completion) API. <br />
+Connect to Moonshot AI's [Chat Completion API](https://platform.moonshot.ai/docs/api/chat#chat-completion). You can set this property to _true_ or configure it using an object:<br />
 `model` is the name of the Kimi model to be used by the API. <br />
 `temperature` controls the randomness of responses (0.0-2.0). Higher values produce more creative outputs. <br />
 `max_tokens` limits the maximum number of tokens in the generated response. <br />
